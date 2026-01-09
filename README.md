@@ -1,5 +1,7 @@
 # Saksham: Judicial Transcription Assistant ⚖️
 
+**[🔴 LIVE DEMO](https://saksham-court-ai.web.app)** | **[💻 GITHUB REPO](https://github.com/CyberSirenDev/SAKSHAM)**
+
 **Saksham** is an AI-powered judicial transcription tool designed to digitize and automate the transcription of court shorthand notes into authoritative legal English. It leverages Google's **Gemini 2.0 Flash** model to ensure high accuracy, strictly adhering to judicial protocols and formatting.
 
 ![Saksham UI](./public/screenshot.png) *(Note: Add a screenshot here before submitting)*
